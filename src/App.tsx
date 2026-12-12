@@ -214,7 +214,7 @@ export default function App() {
 
         <div className="relative mx-auto flex min-h-screen w-full max-w-6xl flex-col px-4 sm:px-6 lg:px-8">
           {/* Top Bar */}
-          <header className="animate-fade-up flex items-center justify-between gap-4 border-b border-slate-800/80 py-4 sm:py-5">
+          <header className="flex items-center justify-between gap-4 border-b border-slate-800/80 py-4 sm:py-5">
             <div className="flex items-center gap-2.5 min-w-0">
               <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-emerald-500/30 bg-emerald-500/10 text-emerald-400">
                 <ShieldCheck className="h-5 w-5" aria-hidden="true" />
@@ -237,7 +237,7 @@ export default function App() {
           {/* Main Content */}
           <main className="flex-1 space-y-6 pt-7 sm:pt-9">
             {/* Hero / Context Section */}
-            <section className="animate-fade-up animate-delay-1 space-y-3 max-w-3xl">
+            <section className="space-y-3 max-w-3xl">
               <h1 className="font-display text-2xl font-bold tracking-tight text-slate-50 sm:text-3xl lg:text-[34px] [text-wrap:balance]">
                 Text Encryption &amp; Decryption Tool
               </h1>
@@ -250,7 +250,7 @@ export default function App() {
             </section>
 
             {/* MitM & Network Sniffing Preview */}
-            <div className="animate-fade-up animate-delay-2">
+            <div>
               <MitmPreviewCard
                 mode={mode}
                 method={method}
@@ -262,7 +262,7 @@ export default function App() {
             {/* Primary Encryption Workspace */}
             <section
               aria-label="Encryption and decryption workspace"
-              className="animate-fade-up animate-delay-3 rounded-2xl border border-slate-800/90 bg-slate-900/60 p-4 sm:p-6 space-y-5"
+              className="rounded-2xl border border-slate-800/90 bg-slate-900/60 p-4 sm:p-6 space-y-5"
             >
               {/* Top Controls: Mode Toggle + Method Tabs */}
               <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
@@ -424,7 +424,7 @@ export default function App() {
                           placeholder="Enter a strong passphrase or generate one..."
                           autoComplete="off"
                           spellCheck={false}
-                          className="min-h-[46px] w-full rounded-xl border border-slate-700/80 bg-slate-950/90 pl-3.5 pr-24 font-mono text-sm text-slate-100 placeholder:font-sans placeholder:text-slate-500 transition-colors duration-200 focus:border-emerald-500/70 focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
+                          className="min-h-[46px] w-full rounded-xl border border-slate-700/80 bg-slate-950/90 pl-3.5 pr-24 font-mono text-sm text-slate-100 placeholder:font-sans placeholder:text-slate-400 transition-colors duration-200 focus:border-emerald-500/70 focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
                         />
 
                         <div className="absolute inset-y-0 right-1.5 flex items-center gap-1">
@@ -527,7 +527,7 @@ export default function App() {
                 {method === 'base64' && (
                   <div className="flex items-center justify-between gap-2 text-xs text-slate-400">
                     <span>No passphrase required for deterministic UTF-8 Base64 encoding.</span>
-                    <span className="hidden sm:inline font-mono text-slate-500">RFC 4648</span>
+                    <span className="hidden sm:inline font-mono text-slate-400">RFC 4648</span>
                   </div>
                 )}
               </div>
@@ -544,7 +544,7 @@ export default function App() {
                       >
                         {mode === 'encrypt' ? 'Plaintext Input' : 'Ciphertext Input'}
                       </label>
-                      <span className="text-xs font-mono tabular-nums text-slate-500 whitespace-nowrap">
+                      <span className="text-xs font-mono tabular-nums text-slate-400 whitespace-nowrap">
                         {inputText.length} chars
                       </span>
                     </div>
@@ -575,7 +575,7 @@ export default function App() {
                     }}
                     placeholder={inputPlaceholder}
                     spellCheck={mode === 'encrypt'}
-                    className={`cg-scroll min-h-[210px] sm:min-h-[250px] flex-1 w-full resize-y rounded-lg border border-slate-800/80 bg-slate-900/50 p-3.5 text-sm leading-relaxed text-slate-100 placeholder:text-slate-500 transition-colors duration-200 focus:border-emerald-500/60 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 ${
+                    className={`cg-scroll min-h-[210px] sm:min-h-[250px] flex-1 w-full resize-y rounded-lg border border-slate-800/80 bg-slate-900/50 p-3.5 text-sm leading-relaxed text-slate-100 placeholder:text-slate-400 transition-colors duration-200 focus:border-emerald-500/60 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 ${
                       isInputMonospace ? 'font-mono break-all' : 'font-sans'
                     }`}
                   />
@@ -588,7 +588,7 @@ export default function App() {
                       <span className="font-display text-sm font-semibold text-slate-100 truncate">
                         {mode === 'encrypt' ? 'Encrypted Output' : 'Decrypted Message'}
                       </span>
-                      <span className="text-xs font-mono tabular-nums text-slate-500 whitespace-nowrap">
+                      <span className="text-xs font-mono tabular-nums text-slate-400 whitespace-nowrap">
                         {outputText.length} chars
                       </span>
                     </div>
@@ -654,7 +654,7 @@ export default function App() {
                         }
                       />
                     ) : (
-                      <p className="text-sm text-slate-500 select-none">
+                      <p className="text-sm text-slate-400 select-none">
                         {outputEmptyHint}
                       </p>
                     )}

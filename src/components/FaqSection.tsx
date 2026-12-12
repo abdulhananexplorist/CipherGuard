@@ -93,7 +93,7 @@ export function FaqSection() {
   return (
     <section
       aria-labelledby="faq-heading"
-      className="animate-fade-up animate-delay-4 pt-4 space-y-4"
+      className="pt-4 space-y-4"
     >
       <div className="flex items-center gap-2.5">
         <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-800 bg-slate-900/90 text-emerald-400">

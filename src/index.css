@@ -22,47 +22,16 @@
   }
 }
 
-/* Smooth staggered entrance animations */
-@keyframes cg-fade-up {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
+/* Output reveal animation (user-triggered only, never hides initial page paint) */
 @keyframes cg-reveal {
   from {
-    opacity: 0.35;
+    opacity: 0.75;
     transform: translateY(3px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
   }
-}
-
-.animate-fade-up {
-  animation: cg-fade-up 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.animate-delay-1 {
-  animation-delay: 60ms;
-}
-
-.animate-delay-2 {
-  animation-delay: 120ms;
-}
-
-.animate-delay-3 {
-  animation-delay: 180ms;
-}
-
-.animate-delay-4 {
-  animation-delay: 240ms;
 }
 
 .animate-output-reveal {
@@ -117,7 +86,6 @@
     scroll-behavior: auto;
   }
 
-  .animate-fade-up,
   .animate-output-reveal {
     animation: none !important;
   }

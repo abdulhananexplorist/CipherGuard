@@ -9,6 +9,8 @@ export default defineConfig(() => {
     base: '/',
     build: {
       outDir: 'dist',
+      minify: 'esbuild' as const,
+      cssMinify: true,
     },
     plugins: [
       react(),
