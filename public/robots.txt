@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cipherguard-explorist.vercel.app/sitemap.xml
