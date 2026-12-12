@@ -1,0 +1,8 @@
+{
+  "name": "CipherGuard — Text Encryption & Decryption Tool",
+  "description": "Secure sensitive messages in your browser using AES-256-GCM encryption, Caesar Cipher learning mode, and Base64 encoding with zero server transmission.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
